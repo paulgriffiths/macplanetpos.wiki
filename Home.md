@@ -1,4 +1,4 @@
-Welcome to the macplanetpos wiki!
+Welcome to the MacAstro wiki!
 
 Instructions
 ------------
